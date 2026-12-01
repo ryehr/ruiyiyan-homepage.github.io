@@ -32,8 +32,8 @@ I am supported by a [JSPS Research Fellowship for Young Scientists (DC2)](https:
 I am always happy to talk about memory in LLMs and agents, retrieval, steganography, or watermarking — feel free to reach out by [email](mailto:ruiyi@nlp.ist.i.kyoto-u.ac.jp).
 
 # 🔥 News
-- *2026.11*: &nbsp;📢 Released **RoDeL**, which distills a document from an LLM's context into its parameters by training the teacher and the student as separate adapters.
-- *2026.11*: &nbsp;📢 Released **Re³Rank**, a listwise reranker that scores candidates with attention heads conditioned on an LLM's reasoning trace, along with its code and trained models.
+- *2026.11*: &nbsp;📢 Released *RoDeL: Role-Decoupled Learning for Context Distillation*.
+- *2026.11*: &nbsp;📢 Released *Re³Rank: Listwise Reranking with Reasoning-Conditioned Retrieval Heads*.
 - *2026.08*: &nbsp;🎉 Two papers accepted to **EMNLP 2026**: *MemDefrag* and our survey on linguistic steganography.
 - *2026.04*: &nbsp;🎉 Two papers accepted to **ACL 2026**: *Efficient Provably Secure Linguistic Steganography via Range Coding* and *Anchored Sliding Window*.
 - *2025.12*: &nbsp;💻 Started a research internship at **Tencent (Tokyo)**, working on memory for LLM agents.
