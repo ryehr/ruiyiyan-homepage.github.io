@@ -21,13 +21,18 @@ I am a Ph.D. student at the [Language Media Processing Lab](https://nlp.ist.i.ky
 
 My earlier work is on the security of text that language models generate — **linguistic steganography and watermarking**, where I looked at how provable guarantees hold up once a message has to survive a real channel, and at what the tokenizer quietly breaks along the way. I also [surveyed that field](https://arxiv.org/abs/2608.29077).
 
-My current focus is **memory in large language models and the agents built on them**. Long-term memory is still the weak point: a model accumulates history faster than it can organize it, and what it has stored degrades as it keeps being updated. I am interested in managing that from the inside — using signals the model already exposes to decide what is worth keeping, how it should be arranged, and what can be forgotten. The same idea carries over to **retrieval**: [Re³Rank](https://arxiv.org/abs/2611.02550) reranks candidates using a few attention heads conditioned on the model's own reasoning trace.
+My current focus is **memory in large language models and the agents built on them**, and my work covers all three forms that memory takes:
+
+- **Latent memory**, kept as hidden states: [MemDefrag](https://arxiv.org/abs/2607.05969) traces the stored fragments a query needs, reorganizes them, and forgets the least informative ones once capacity runs out.
+- **Token memory**, the text a model reads in its context: [Re³Rank](https://arxiv.org/abs/2611.02550) picks out the relevant evidence with attention heads conditioned on the model's own reasoning trace.
+- **Parametric memory**, written into the model's weights: [RoDeL](https://arxiv.org/abs/2611.37263) distills a document from the context into an adapter, training the teacher and the student of that process as separate roles.
 
 I am supported by a [JSPS Research Fellowship for Young Scientists (DC2)](https://www.jsps.go.jp/english/e-pd/index.html) and the Kyoto University DoGS SPRING Program. You can find my work on <a href='https://scholar.google.com/citations?user=Wfkf1S4AAAAJ'>Google Scholar</a> <a href='https://scholar.google.com/citations?user=Wfkf1S4AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
 
-I am always happy to talk about steganography, watermarking, agent memory, or reranking — feel free to reach out by [email](mailto:ruiyi@nlp.ist.i.kyoto-u.ac.jp).
+I am always happy to talk about memory in LLMs and agents, retrieval, steganography, or watermarking — feel free to reach out by [email](mailto:ruiyi@nlp.ist.i.kyoto-u.ac.jp).
 
 # 🔥 News
+- *2026.11*: &nbsp;📢 Released **RoDeL**, which distills a document from an LLM's context into its parameters by training the teacher and the student as separate adapters.
 - *2026.11*: &nbsp;📢 Released **Re³Rank**, a listwise reranker that scores candidates with attention heads conditioned on an LLM's reasoning trace, along with its code and trained models.
 - *2026.08*: &nbsp;🎉 Two papers accepted to **EMNLP 2026**: *MemDefrag* and our survey on linguistic steganography.
 - *2026.04*: &nbsp;🎉 Two papers accepted to **ACL 2026**: *Efficient Provably Secure Linguistic Steganography via Range Coding* and *Anchored Sliding Window*.
@@ -57,6 +62,8 @@ I am always happy to talk about steganography, watermarking, agent memory, or re
 - **A Secure and Disambiguating Approach for Generative Linguistic Steganography**, **Ruiyi Yan**, Yating Yang, Tian Song, **IEEE Signal Processing Letters**, vol. 30, pp. 1047–1051, 2023 \| [<i class="ai ai-ieee"></i> **Paper**](https://doi.org/10.1109/LSP.2023.3302749) \| [<i class="fab fa-github"></i> **Code**](https://github.com/ryehr/MWIS-disambiguation)
 
 ## Preprints and Manuscripts under Review
+
+- **RoDeL: Role-Decoupled Learning for Context Distillation**, **Ruiyi Yan**, Zhuoyuan Mao, Yugo Murawaki, Yiwen Guo, *arXiv preprint, 2026* \| [<i class="ai ai-arxiv"></i> **arXiv**](https://arxiv.org/abs/2611.37263) \| [<i class="fab fa-github"></i> **Code**](https://github.com/ryehr/RoDeL)
 
 - **Re³Rank: Listwise Reranking with Reasoning-Conditioned Retrieval Heads**, **Ruiyi Yan**, Zhuoyuan Mao, Yugo Murawaki, Yiwen Guo, *arXiv preprint, 2026* \| [<i class="ai ai-arxiv"></i> **arXiv**](https://arxiv.org/abs/2611.02550) \| [<i class="fab fa-github"></i> **Code**](https://github.com/ryehr/RE3RANK) \| [🤗 **Models**](https://huggingface.co/collections/Ryehr/re3rank-6ae816c96f893091e4e93ca9)
 
