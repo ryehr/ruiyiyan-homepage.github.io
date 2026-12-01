@@ -27,7 +27,7 @@ My current focus is **memory in large language models and the agents built on th
 - **Token memory**, the text a model reads in its context: [Re³Rank](https://arxiv.org/abs/2611.02550) queries retrieval heads with the model's own reasoning trace instead of the bare question, so that even its 0.6B model outperforms rerankers of up to 32B parameters.
 - **Parametric memory**, written into the model's weights: [RoDeL](https://arxiv.org/abs/2611.37263) trains the teacher and the student of context distillation as separate adapters that co-evolve, outperforming the best baseline by up to 9.6 points in domain.
 
-I am supported by a [JSPS Research Fellowship for Young Scientists (DC2)](https://www.jsps.go.jp/english/e-pd/index.html) and the Kyoto University DoGS SPRING Program. You can find my work on <a href='https://scholar.google.com/citations?user=Wfkf1S4AAAAJ'>Google Scholar</a> <a href='https://scholar.google.com/citations?user=Wfkf1S4AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
+I am supported by a [JSPS Research Fellowship for Young Scientists (DC2)](https://www.jsps.go.jp/english/e-pd/index.html). You can find my work on <a href='https://scholar.google.com/citations?user=Wfkf1S4AAAAJ'>Google Scholar</a> <a href='https://scholar.google.com/citations?user=Wfkf1S4AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
 
 I am always happy to talk about memory in LLMs and agents, retrieval, steganography, or watermarking — feel free to reach out by [email](mailto:ruiyi@nlp.ist.i.kyoto-u.ac.jp).
 
@@ -45,9 +45,9 @@ I am always happy to talk about memory in LLMs and agents, retrieval, steganogra
 
 <sup>\*</sup> All papers below are first-author. See [Google Scholar](https://scholar.google.com/citations?user=Wfkf1S4AAAAJ) for the complete list.
 
-- **MemDefrag: Latent Memory Defragmentation for Large Language Models**, **Ruiyi Yan**, Zhuoyuan Mao, Yiwen Guo, **EMNLP 2026** \| [<i class="ai ai-arxiv"></i> **arXiv**](https://arxiv.org/abs/2607.05969) \| [<i class="fab fa-github"></i> **Code**](https://github.com/ryehr/MemDefrag)
+- **MemDefrag: Latent Memory Defragmentation for Large Language Models**, **Ruiyi Yan**, Zhuoyuan Mao, Yiwen Guo, **EMNLP 2026**, pp. 23952–23972 \| [<i class="ai ai-open-access"></i> **Paper**](https://aclanthology.org/2026.emnlp-main.1043/) \| [<i class="ai ai-arxiv"></i> **arXiv**](https://arxiv.org/abs/2607.05969) \| [<i class="fab fa-github"></i> **Code**](https://github.com/ryehr/MemDefrag)
 
-- **A Comprehensive Survey on Linguistic Steganography: Methods, Countermeasures, Evaluation, and Challenges**, **Ruiyi Yan**, Chenhui Chu, Zhongliang Yang, Yugo Murawaki, **EMNLP 2026** \| [<i class="ai ai-arxiv"></i> **arXiv**](https://arxiv.org/abs/2608.29077)
+- **A Comprehensive Survey on Linguistic Steganography: Methods, Countermeasures, Evaluation, and Challenges**, **Ruiyi Yan**, Chenhui Chu, Zhongliang Yang, Yugo Murawaki, **EMNLP 2026**, pp. 24271–24306 \| [<i class="ai ai-open-access"></i> **Paper**](https://aclanthology.org/2026.emnlp-main.1058/) \| [<i class="ai ai-arxiv"></i> **arXiv**](https://arxiv.org/abs/2608.29077)
 
 - **Efficient Provably Secure Linguistic Steganography via Range Coding**, **Ruiyi Yan**, Yugo Murawaki, **ACL 2026**, pp. 890–907 \| [<i class="ai ai-open-access"></i> **Paper**](https://aclanthology.org/2026.acl-long.39/) \| [<i class="ai ai-arxiv"></i> **arXiv**](https://arxiv.org/abs/2604.08052) \| [<i class="fab fa-github"></i> **Code**](https://github.com/ryehr/RRC_steganography)
 
@@ -71,7 +71,7 @@ I am always happy to talk about memory in LLMs and agents, retrieval, steganogra
 
 # 🎖 Honors and Awards
 - *2026.04 – 2028.03*, JSPS Research Fellowship for Young Scientists (DC2), Japan Society for the Promotion of Science.
-- *2024.10 – 2027.09*, DoGS Fellow, Kyoto University DoGS SPRING Program.
+- *2024.10 – 2026.03*, DoGS Fellow, Kyoto University DoGS SPRING Program.
 
 # 📖 Educations
 - *2024.10 – present*, Ph.D. student in Informatics (Intelligence Science and Technology), Kyoto University, Kyoto, Japan.
